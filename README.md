@@ -96,6 +96,12 @@ Give me each finding's rule code and source location.
 The page structure includes the main landmark and an `h1` heading.
 ZemDomu reports `ZMD004` at the image because it is missing an `alt` attribute.
 
+MCP 0.3.0 runs the [18 checks added in Core 2.2.0](https://zemdomu.dev/docs#core-2-2).
+For example, `find_semantic_issues` reports `ZMD023` on a clickable `div`
+without keyboard support. It can also report `ZMD025` when an ARIA reference
+has no target on a fully resolved page. Supply the route and entry file for
+the page that owns both the reference and the intended target.
+
 ## Tools
 
 | Tool | Returns | Optional limit |

@@ -1,6 +1,6 @@
 {
   "name": "zemdomu-mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "license": "MIT",
   "type": "module",
   "description": "Read-only semantic HTML and accessibility analysis for MCP clients.",
@@ -24,7 +24,7 @@
   "dependencies": {
     "@modelcontextprotocol/server": "2.3.1",
     "typescript": "5.9.3",
-    "zemdomu": "2.1.0",
+    "zemdomu": "2.2.0",
     "zod": "4.6.7"
   },
   "devDependencies": {

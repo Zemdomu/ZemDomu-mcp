@@ -1,5 +1,11 @@
 ## Unreleased
 
+## 0.3.0
+
+### Feature
+
+- Feature: run 18 Core 2.2.0 accessibility checks (ZMD023–ZMD040) in `find_semantic_issues`, including keyboard access, ARIA, forms, dialogs, listboxes, and viewport zoom.
+
 ## 0.2.0
 
 ### Feature

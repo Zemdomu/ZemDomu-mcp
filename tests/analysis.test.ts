@@ -63,6 +63,13 @@ test("returns schema-valid bounded semantics without source bodies or absolute p
 test("returns canonical diagnostics with workspace-relative sources", async (t) => {
   const { parent, root } = fixture();
   t.after(() => fs.rmSync(parent, { recursive: true, force: true }));
+  write(root, "src/Child.tsx", `export default function Child() {
+    return <section>
+      <img />
+      <div onClick={() => undefined}>Save</div>
+      <button aria-describedby="missing-description">Continue</button>
+    </section>;
+  }`);
   const run = await runner(root).run(
     "find_semantic_issues",
     { route: "/products", entryFile: "src/Page.tsx", maxDiagnostics: 50 },
@@ -71,6 +78,10 @@ test("returns canonical diagnostics with workspace-relative sources", async (t) 
   assert.ok("diagnostics" in run.result);
   const result = semanticIssuesOutputSchema.parse(run.result);
   assert.ok(result.diagnostics.some((diagnostic) => diagnostic.code === "ZMD004"));
+  for (const code of ["ZMD023", "ZMD025"]) {
+    assert.ok(result.diagnostics.some((diagnostic) =>
+      diagnostic.code === code && diagnostic.source.file === "src/Child.tsx"), code);
+  }
   assert.ok(result.diagnostics.every((diagnostic) => !path.isAbsolute(diagnostic.source.file)));
   assert.equal(result.sourceExcerpts, undefined);
 });

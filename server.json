@@ -14,13 +14,15 @@
       "mimeType": "image/png"
     }
   ],
-  "version": "0.2.0",
+  "version": "0.3.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "zemdomu-mcp",
-      "version": "0.2.0",
-      "transport": { "type": "stdio" },
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
       "packageArguments": [
         {
           "type": "named",
