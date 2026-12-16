@@ -1,5 +1,9 @@
 ## Unreleased
 
+### Feature
+
+- Feature: load ZemDomu as a Cursor plugin for semantic accessibility analysis in the open project.
+
 ## 0.3.0
 
 ### Feature

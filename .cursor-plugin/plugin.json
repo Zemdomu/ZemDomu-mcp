@@ -1,0 +1,21 @@
+{
+  "name": "zemdomu",
+  "displayName": "ZemDomu",
+  "version": "0.3.0",
+  "description": "Inspect page structure and find semantic accessibility issues with source locations in your local project.",
+  "author": {
+    "name": "ZemDomu",
+    "email": "hello@zemdomu.dev"
+  },
+  "homepage": "https://zemdomu.dev/docs/installation/mcp#cursor",
+  "repository": "https://github.com/Zemdomu/ZemDomu-mcp",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "semantic HTML",
+    "React",
+    "Vue",
+    "MCP"
+  ],
+  "logo": "desktop/icon.png"
+}

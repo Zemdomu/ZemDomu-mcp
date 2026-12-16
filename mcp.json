@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "zemdomu": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--package",
+        "zemdomu-mcp@0.3.0",
+        "zemdomu-mcp",
+        "--root",
+        "${workspaceFolder}"
+      ]
+    }
+  }
+}

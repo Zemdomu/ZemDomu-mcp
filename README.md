@@ -42,6 +42,14 @@ the command before trusting the server.
 For Codex, Claude Code, and Cursor, see the
 [coding assistant setup guide](https://zemdomu.dev/docs/installation/mcp).
 
+## Cursor plugin
+
+Use Node.js 22.17 or later and open the project you want to analyze in
+Cursor. Enable the ZemDomu MCP server under **Customize** after loading
+the plugin. It uses the open project folder as its analysis root and runs
+the pinned `zemdomu-mcp` npm release locally. For manual setup or troubleshooting,
+see the [Cursor installation guide](https://zemdomu.dev/docs/installation/mcp#cursor).
+
 ## Claude Desktop
 
 Download the `.mcpb` bundle from the [installation guide](https://zemdomu.dev/docs/installation/mcp).
